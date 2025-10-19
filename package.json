@@ -1,0 +1,24 @@
+{
+  "name": "nodejspro",
+  "version": "1.0.0",
+  "description": "node js mvc",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daihoclaptrinh/nodejs_beginner.git"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "quangdai",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/daihoclaptrinh/nodejs_beginner/issues"
+  },
+  "homepage": "https://github.com/daihoclaptrinh/nodejs_beginner#readme"
+}
